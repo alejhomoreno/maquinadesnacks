@@ -1,4 +1,4 @@
-package maquinaSnacks;
+package maquina_snacks_archivos.dominio;
 
 import java.io.Serializable;
 import java.util.Objects;
@@ -18,6 +18,9 @@ public class Snack implements Serializable {
         this();
         this.nombre = nombre;
         this.precio = precio;
+    }
+
+    public Snack(String nombre, String precio) {
     }
 
     public static int getContadorSnacks() {
@@ -52,6 +55,9 @@ public class Snack implements Serializable {
                 ", precio=" + precio +
                 '}';
     }
+     public String escribirSnack(){
+        return idSnacks + "," + nombre + "," + precio;
+     }
 
     @Override
     public boolean equals(Object o) {
